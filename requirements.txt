@@ -1,0 +1,22 @@
+# ── Core ──────────────────────────────────────────
+langgraph>=0.2
+langchain>=0.3
+langchain-core>=0.3
+
+# ── LLM providers (uncomment the one you use) ────
+# langchain-google-genai      # Gemini
+# langchain-openai             # OpenAI / Azure
+# langchain-anthropic          # Claude
+# langchain-ollama             # Local models via Ollama
+
+# ── Tools / search ────────────────────────────────
+langchain-community
+duckduckgo-search
+
+# ── RAG / vector stores (uncomment as needed) ────
+# chromadb
+# sentence-transformers
+# faiss-cpu
+
+# ── Utilities ─────────────────────────────────────
+python-dotenv
